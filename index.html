@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alarm App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⏰ Alarm App</h1>
+
+    <!-- LIVE CLOCK -->
+    <div id="clock">00:00:00</div>
+
+    <!-- SET ALARM -->
+    <input type="time" id="alarmTime">
+    <button onclick="addAlarm()">Add Alarm</button>
+
+    <h3>Alarms</h3>
+    <ul id="alarmList"></ul>
+
+</div>
+
+<audio id="sound" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
